@@ -1,0 +1,12 @@
+name = "notification-worker"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Con onboarding@resend.dev solo puedes enviar al correo dueño de tu cuenta Resend.
+# Para enviar a cualquier cliente, verifica un dominio en Resend y cambia este valor.
+FROM_EMAIL = "Alquiler de Vehículos <onboarding@resend.dev>"
+
+# Secretos (NO van aquí, se cargan con `wrangler secret put`):
+#   WEBHOOK_SECRET
+#   RESEND_API_KEY
